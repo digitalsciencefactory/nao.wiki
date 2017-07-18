@@ -2,3 +2,8 @@ https://www.touraineverte.fr/google-maps-api-version-3/exemple-tutoriel-cartes-m
 
 
 https://openclassrooms.com/courses/google-maps-sur-votre-page-web
+
+
+https://www.alsacreations.com/tuto/lire/926-geolocalisation-geolocation-html5.html
+
+https://openclassrooms.com/forum/sujet/api-google-maps-v3-recuperer-coordonnees-du-lieu-clique-58165
